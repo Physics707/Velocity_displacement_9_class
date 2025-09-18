@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Скорость и перемещение при прямолинейном равноускоренном движении</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        dark: {
+                            800: '#1a1a1a',
+                            900: '#121212'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script type="text/javascript" async
+        src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
+    </script>
+    <style>
+        .formula {
+            font-size: 1.25rem;
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background-color: rgba(255,255,255,0.05);
+            border-radius: 0.5rem;
+            border-left: 4px solid #3b82f6;
+        }
+        .task-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .task-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <header class="mb-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+                Скорость и перемещение при прямолинейном равноускоренном движении
+            </h1>
+            <p class="text-lg text-gray-300">9 класс | Физика</p>
+        </header>
+
+        <!-- Learning Objective -->
+        <div class="bg-blue-900/30 p-4 rounded-lg mb-8 border-l-4 border-blue-500">
+            <h2 class="text-xl font-semibold text-blue-300 mb-2">Цель урока (9.2.1.5):</h2>
+            <p>Применять формулы скорости и ускорения при равнопеременном прямолинейном движении в решении задач.</p>
+        </div>
+
+        <!-- Theory Section -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-blue-400 border-b pb-2 border-blue-700">Теоретический материал</h2>
+            
+            <div class="space-y-6">
+                <div class="formula">
+                    Ускорение — это физическая величина, характеризующая быстроту изменения скорости:
+                    \[ a = \frac{v - v_0}{t} \]
+                    где \( a \) — ускорение, \( v \) — конечная скорость, \( v_0 \) — начальная скорость, \( t \) — время.
+                </div>
+
+                <div class="formula">
+                    Скорость в любой момент времени при равноускоренном движении:
+                    \[ v = v_0 + at \]
+                </div>
+
+                <div class="formula">
+                    Перемещение при равноускоренном движении:
+                    \[ s = v_0 t + \frac{at^2}{2} \]
+                </div>
+
+                <div class="formula">
+                    Перемещение, выраженное через начальную и конечную скорость:
+                    \[ s = \frac{v^2 - v_0^2}{2a} \quad \text{или} \quad s = \frac{v + v_0}{2} \cdot t \]
+                </div>
+
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-yellow-300">Важно помнить:</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-300">
+                        <li>Если тело разгоняется — ускорение положительно (\( a > 0 \)).</li>
+                        <li>Если тело тормозит — ускорение отрицательно (\( a < 0 \)).</li>
+                        <li>При \( v_0 = 0 \) формулы упрощаются: \( v = at \), \( s = \frac{at^2}{2} \).</li>
+                        <li>Единицы измерения: скорость — м/с, ускорение — м/с², время — с, перемещение — м.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-green-400 border-b pb-2 border-green-700">Практика: Решение задач</h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Task 1 -->
+                <div class="task-card bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-green-300">Задача 1</h3>
+                    <p class="mb-4">Автомобиль начал движение с ускорением 2 м/с². Какую скорость он разовьёт через 10 секунд?</p>
+                    <div class="formula bg-gray-700">
+                        <strong>Решение:</strong><br>
+                        \( v_0 = 0 \), \( a = 2 \, \text{м/с}^2 \), \( t = 10 \, \text{с} \)<br>
+                        \( v = v_0 + at = 0 + 2 \cdot 10 = 20 \, \text{м/с} \)
+                    </div>
+                </div>
+
+                <!-- Task 2 -->
+                <div class="task-card bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-green-300">Задача 2</h3>
+                    <p class="mb-4">Поезд, двигаясь со скоростью 15 м/с, начал тормозить с ускорением -0,5 м/с². Какой путь он пройдёт до полной остановки?</p>
+                    <div class="formula bg-gray-700">
+                        <strong>Решение:</strong><br>
+                        \( v_0 = 15 \, \text{м/с} \), \( v = 0 \), \( a = -0.5 \, \text{м/с}^2 \)<br>
+                        \( s = \frac{v^2 - v_0^2}{2a} = \frac{0 - 225}{2 \cdot (-0.5)} = \frac{-225}{-1} = 225 \, \text{м} \)
+                    </div>
+                </div>
+
+                <!-- Task 3 -->
+                <div class="task-card bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-green-300">Задача 3</h3>
+                    <p class="mb-4">Тело движется с ускорением 3 м/с² из состояния покоя. Какой путь оно пройдёт за 5 секунд?</p>
+                    <div class="formula bg-gray-700">
+                        <strong>Решение:</strong><br>
+                        \( v_0 = 0 \), \( a = 3 \, \text{м/с}^2 \), \( t = 5 \, \text{с} \)<br>
+                        \( s = v_0 t + \frac{at^2}{2} = 0 + \frac{3 \cdot 25}{2} = 37.5 \, \text{м} \)
+                    </div>
+                </div>
+
+                <!-- Task 4 -->
+                <div class="task-card bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-green-300">Задача 4</h3>
+                    <p class="mb-4">Скорость автомобиля увеличилась с 10 м/с до 30 м/с за 20 секунд. Найдите ускорение и пройденный путь.</p>
+                    <div class="formula bg-gray-700">
+                        <strong>Решение:</strong><br>
+                        \( a = \frac{v - v_0}{t} = \frac{30 - 10}{20} = 1 \, \text{м/с}^2 \)<br>
+                        \( s = \frac{v + v_0}{2} \cdot t = \frac{30 + 10}{2} \cdot 20 = 20 \cdot 20 = 400 \, \text{м} \)
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Summary -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-purple-400 border-b pb-2 border-purple-700">Выводы</h2>
+            <div class="bg-purple-900/20 p-6 rounded-lg">
+                <ul class="list-disc list-inside space-y-3 text-lg">
+                    <li>При равноускоренном движении скорость изменяется линейно со временем: \( v = v_0 + at \).</li>
+                    <li>Перемещение зависит от времени квадратично: \( s = v_0 t + \frac{at^2}{2} \).</li>
+                    <li>Ускорение показывает, насколько быстро изменяется скорость тела.</li>
+                    <li>Знание формул позволяет решать широкий класс задач на движение.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Homework -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-orange-400 border-b pb-2 border-orange-700">Домашнее задание</h2>
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <ol class="list-decimal list-inside space-y-3">
+                    <li>Выучить формулы скорости и перемещения при равноускоренном движении.</li>
+                    <li>Решить задачи:
+                        <ul class="list-disc list-inside mt-2 ml-4">
+                            <li>Тело движется с ускорением 4 м/с² из состояния покоя. Найти его скорость через 8 с и пройденный путь.</li>
+                            <li>Автомобиль тормозит с ускорением -2 м/с². Начальная скорость 20 м/с. Через сколько времени он остановится? Какой путь пройдёт?</li>
+                        </ul>
+                    </li>
+                    <li>Подготовить примеры равноускоренного движения из жизни.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-16 pt-8 border-t border-gray-700 text-center text-xs text-gray-500">
+            <p>Учитель физики: Кунгозин Даулет Багдашұлы</p>
+            <p class="mt-2">© 2025 Физика 9 класс. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Simple animation on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('h2, .task-card, .formula');
+            elements.forEach((el, index) => {
+                setTimeout(() => {
+                    el.style.opacity = "1";
+                    el.style.transform = "translateY(0)";
+                }, index * 100);
+            });
+        });
+
+        // Add transition classes
+        document.querySelectorAll('h2, .task-card, .formula').forEach(el => {
+            el.style.opacity = "0";
+            el.style.transform = "translateY(20px)";
+            el.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+        });
+    </script>
+</body>
+</html>
